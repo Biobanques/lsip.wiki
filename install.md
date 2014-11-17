@@ -30,7 +30,7 @@ Unzip the file into your server web directory.(default to /var/www) :
     root@debian# unzip master.zip -d /var/www/
 
 _<h2>6. Configure software</h2>_
-* In order to work properly, webserver needs to have write access rule on the following directories :
+* In order to work properly, webserver needs to have write access on the following directories :
   *  /protected/runtime
   *  /assets
 
