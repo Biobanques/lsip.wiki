@@ -3,7 +3,7 @@
 LSIP is a lightweight identity data server designed to simply manage identities ans help you
 to keep your data anonymous.
 
-[__How to install?__](https://github.com/Biobanques/lsip/wiki/install)
+[__How to install?__](install.md)
 *Installation instructions for database and software.*
 
 [__Main features__](features.md)
