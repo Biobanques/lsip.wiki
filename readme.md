@@ -8,4 +8,3 @@ to keep your data anonymous.
 
 [__Main features__](features)
 *Describe users profiles and reachable features.*
-
