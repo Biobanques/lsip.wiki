@@ -40,6 +40,7 @@ _<h2>6. Configure software</h2>_
 
     root@debian#cp /var/www/lsip-master/CommonProperties_default.php /var/www/lsip-master/CommonProperties.php
 * Open the new file with an editor, and follow instructions to fill config file with your informations.
+
 Note that the folder called 'MASS_IMPORT_FOLDER' must be reachable by external users for saving files.
 
 _<h2>7. Install database</h2>_
