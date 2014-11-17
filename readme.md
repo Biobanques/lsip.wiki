@@ -9,7 +9,7 @@ vertical-align:top;
 margin:5px;
 padding:5px;
 text-align:justify">
-[_How to install?_](./install.md)<br>
+[_How to install?_](install.md)<br>
 Installation instructions for database and software.
 </p>
 <p style=
@@ -19,7 +19,7 @@ vertical-align:top;
 margin:5px;
 padding:5px;;
 text-align:justify">
-[_Main features_](./features.md)<br>
+[_Main features_](features.md)<br>
 Describe users profiles and reachable features.
 </p>
 </div>
