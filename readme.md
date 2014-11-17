@@ -9,7 +9,7 @@ vertical-align:top;
 margin:5px;
 padding:5px;
 text-align:justify">
-[_How to install?_](./install.md)<br>
+[How to install](./install.md)<br>
 Installation instructions for database and software.
 </p>
 <p style=
