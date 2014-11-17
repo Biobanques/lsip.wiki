@@ -3,9 +3,9 @@
 LSIP is a lightweight identity data server designed to simply manage identities ans help you
 to keep your data anonymous.
 
-[__How to install?__](install.md)
+[__How to install?__](install)
 *Installation instructions for database and software.*
 
-[__Main features__](features.md)
+[__Main features__](features)
 *Describe users profiles and reachable features.*
 
