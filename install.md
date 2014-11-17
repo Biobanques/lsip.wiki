@@ -1,0 +1,54 @@
+#How to install (debian)
+_<h2>1.Install MySql</h2>_
+
+
+    root@debian# apt-get install mysql-server mysql-client
+    libmysqlclient15-dev mysql-common
+
+*During MySql install, you will be asked for your password. Next steps will use 'root' as MySql login and password.*
+
+_<h2>2. Install Apache webserver</h2>_
+
+
+    root@debian# apt-get install apache2
+
+_<h2>3. Install Php</h2>_
+
+    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli
+
+_<h2>4. Restart Apache webserver</h2>_
+
+    root@debian# service apache stop
+    root@debian# service apache2 start
+
+_<h2>5. Download and unzip LSIP files</h2>_
+[Download file here](https://github.com/Biobanques/lsip/archive/master.zip) or in command line :<br>
+
+    root@debian# wget -P /your/target/directory https://github.com/Biobanques/lsip/archive/master.zip
+Unzip the file into your server web directory.(default to /var/www) :
+
+    root@debian# unzip master.zip -d /var/www/
+
+_<h2>6. Configure software</h2>_
+* In order to work properly, webserver needs to have write access on the following directories :
+  *  /protected/runtime
+  *  
+
+* Copy CommonProperties_default.php to CommonProperties.php. :  
+
+
+    root@debian#cp /var/www/lsip-master/CommonProperties_default.php /var/www/lsip-master/CommonProperties.php
+* Open the new file with an editor, and follow instructions to fill config file with your informations.
+
+_<h2>7. Install database</h2>_
+* Connect to Mysql :
+
+
+    root@debian# mysql -u root -p
+    enter password :      --->Type 'root' here
+    mysql>
+
+*  Create database :
+
+
+    mysql>create database lsip;
