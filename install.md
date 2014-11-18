@@ -30,35 +30,31 @@ Unzip the file into your server web directory.(default to /var/www) :
     root@debian# unzip master.zip -d /var/www/
 
 _<h2>6. Configure software</h2>_
-* In order to work properly, webserver needs to have write access on the following directories :
+In order to work properly, webserver needs to have write access on the following directories :
   *  /protected/runtime
   *  /assets
 
-
-* Copy CommonProperties_default.php to CommonProperties.php. :  
-
+Copy CommonProperties_default.php to CommonProperties.php. :
 
     root@debian#cp /var/www/lsip-master/CommonProperties_default.php /var/www/lsip-master/CommonProperties.php
-* Open the new file with an editor, and follow instructions to fill config file with your informations.
+
+Open the new file with an editor, and follow instructions to fill config file with your informations.
 
 Note that the folder called 'MASS_IMPORT_FOLDER' must be reachable by external users for saving files.
 
 _<h2>7. Install database</h2>_
-* Connect to Mysql :
-
+Connect to Mysql :
 
     root@debian# mysql -u root -p
     enter password :      --->Type 'root' here
     mysql>
 
-*  Create database and connect to it:
-
+Create database and connect to it:
 
     mysql>create database lsip;
     mysql>use lsip;
 
-*   Init database with script :
-
+Init database with script :
 
     mysql> source /var/www/lsip-master/protected/data/LSIP_schema.sql
 
