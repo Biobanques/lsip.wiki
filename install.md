@@ -35,8 +35,7 @@ _<h2>6. Configure software</h2>_
   *  /assets
 
 
-* Copy CommonProperties_default.php to CommonProperties.php. :  
-
+* Copy CommonProperties_default.php to CommonProperties.php :  
 
     root@debian#cp /var/www/lsip-master/CommonProperties_default.php /var/www/lsip-master/CommonProperties.php
 * Open the new file with an editor, and follow instructions to fill config file with your informations.
