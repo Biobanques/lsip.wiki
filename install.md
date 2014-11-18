@@ -12,9 +12,9 @@ _<h2>2. Install Apache webserver</h2>_
 
     root@debian# apt-get install apache2
 
-_<h2>3. Install Php</h2>_
+_<h2>3. Install Php with apache and mysql mods</h2>_
 
-    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli
+    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli php5-mysql
 
 _<h2>4. Restart Apache webserver</h2>_
 
@@ -37,7 +37,8 @@ _<h2>6. Configure software</h2>_
 
 * Copy CommonProperties_default.php to CommonProperties.php. :  
 
-      root@debian#cp /var/www/lsip-master/CommonProperties_default.php /var/www/lsip-master/CommonProperties.php
+
+    root@debian#cp /var/www/lsip-master/CommonProperties_default.php /var/www/lsip-master/CommonProperties.php
 * Open the new file with an editor, and follow instructions to fill config file with your informations.
 
 Note that the folder called 'MASS_IMPORT_FOLDER' must be reachable by external users for saving files.
@@ -50,7 +51,7 @@ _<h2>7. Install database</h2>_
     enter password :      --->Type 'root' here
     mysql>
 
-*  Create database and connect:
+*  Create database and connect to it:
 
 
     mysql>create database lsip;
@@ -60,3 +61,5 @@ _<h2>7. Install database</h2>_
 
 
     mysql> source /var/www/lsip-master/protected/data/LSIP_schema.sql
+
+Script creates tables into database, and defines lsip admin user with admin / lsip as credentials
