@@ -62,4 +62,8 @@ _<h2>7. Install database</h2>_
 
     mysql> source /var/www/lsip-master/protected/data/LSIP_schema.sql
 
-Script creates tables into database, and defines lsip admin user with admin / lsip as credentials
+Script creates tables into database, and defines lsip administrator
+
+***Default credentials are the following :
+admin / lsip***<br>
+***Don't forget to modify them at first connection (menu Manage users)***
