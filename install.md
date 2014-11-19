@@ -14,7 +14,7 @@ _<h2>2. Install Apache webserver</h2>_
 
 _<h2>3. Install Php with apache and mysql mods</h2>_
 
-    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli php5-mysql
+    root@debian# apt-get install php5-common libapache2-mod-php5 php5-cli php5-mysql php-apc
 
 _<h2>4. Restart Apache webserver</h2>_
 
