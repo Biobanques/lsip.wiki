@@ -1,6 +1,6 @@
 #Features
 [[test|features#patients]]
 
-[Patients](#patients)
+[Patients](#patients test)
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-##Patients
+##Patients test
