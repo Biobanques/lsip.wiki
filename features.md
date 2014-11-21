@@ -23,6 +23,22 @@ Displays a list of possible rapprochements, with confirm/wait/cancel action.
 Reachable by server admin and biobank admins.
 Displays a list of possible fusions, with confirm/wait/cancel action. All displayed for server admin, filtered by biobank for biobank admin.
 
+##Import XML
+
+For server admin only.
+
+This runs command to scan import folder and import content of xml files detected.
+
+***This command can take several minutes***
+
+##Rapprochement detection
+
+Reachable by server admin only.
+
+Runs command to detect and save rapprochements on whole database.
+
+***This command can take several minutes***
+
 ##Webservices
 LSIP webservices use SOAP protocol. WSDL is reachable at url www.lsipUrl.com/index.php?r=webService/getWs, by 'webapp' users.
 
