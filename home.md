@@ -1,6 +1,6 @@
 #LSIP - Lightweight Server Identity Patient.
 
-LSIP is a lightweight identity data server designed to simply manage identities ans help you
+LSIP is a lightweight identity data server designed to simply manage identities and help you
 to keep your data anonymous.
 
 [__How to install?__](install)
