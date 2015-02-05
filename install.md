@@ -63,3 +63,7 @@ Script creates tables into database, and defines lsip administrator
 ***Default credentials are the following :
 admin / lsip***<br>
 ***Don't forget to modify them at first connection (menu Manage users)***
+
+If you want to add demo datas, simply apply init sql script : 
+
+    mysql> source /var/www/lsip-master/protected/data/LSIP_init.sql

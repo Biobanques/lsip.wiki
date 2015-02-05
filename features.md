@@ -1,43 +1,62 @@
 #Features
 This describes the main features of LSIP.
 
-
-##Patients, sources and users management
-Reachable only for server admin.
-
-Sources and users : displays a link to manually create items.
-
-Sources, users and patients : display a list of items, with update and delete buttons.
-
-###To Create a new entire source :
-- Create source admin(user with profile 2).
-- Create source third party application (user with profile 3)
-- Create source with source admin id as 'admin' field, and source 3rd party id as 'webapp' field.
+##Patients management
+Reachable by server admin and biobank admins.
+Display a list of items, with update and delete buttons.
 
 ##Rapprochements management
-Available for server admin only.
-
+Reachable by server admin and biobank admins.
 Displays a list of possible rapprochements, with confirm/wait/cancel action.
 
 ##Fusions management
 Reachable by server admin and biobank admins.
 Displays a list of possible fusions, with confirm/wait/cancel action. All displayed for server admin, filtered by biobank for biobank admin.
 
-##Import XML
+##Upload of patients files
+Reachable by server admin and biobank admins.
+Displays a form to upload xml patients files. An example of file is available.
+Files are only stored on server, waiting for system admin integration (see 
 
-For server admin only.
+##Administration
+Available for server admin only.
 
-This runs command to scan import folder and import content of xml files detected.
+###Users management
+Displays a list of users, with update and delete buttons.
 
-***This command can take several minutes***
+Displays a link to create new users.
 
-##Rapprochement detection
+###Sources management
+Displays a list of sources, with update and delete buttons.
 
-Reachable by server admin only.
+Displays a link to create new sources.
+
+####To Create a new entire source :
+- Create source admin(user with profile 2).
+- Create source third party application (user with profile 3)
+- Create source with source admin id as 'admin' field, and source 3rd party id as 'webapp' field.
+
+###Rapprochement detection
 
 Runs command to detect and save rapprochements on whole database.
 
 ***This command can take several minutes***
+
+###Import of XML files
+Available only if files are present in import folder.
+
+Displays a list of uploaded files in a confirm dialog box.
+
+After validation, runs command to scan import folder and import content of xml files detected.
+
+Imported files are saved in a subfolder called 'saved', and treated files in a subfolder called 'treated'.
+
+In treated files, patients informations are replaced with SIP patient id, other informations stay unchanged.
+
+
+***This command can take several minutes***
+
+
 
 ##Webservices
 LSIP webservices use SOAP protocol. WSDL is reachable at url www.lsipUrl.com/index.php?r=webService/getWs, by 'webapp' users.
@@ -54,7 +73,6 @@ $patient is an object designed as a lsip Patients object :
     $patient->id = null;
     $patient->source = '1'; //à identifier en fonction de l'app
     $patient->sourceId = null;
-    $patient->id = null;
     $patient->birthName = null;
     $patient->useName = null;
     $patient->firstName = null;
