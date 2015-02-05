@@ -42,6 +42,10 @@ Open the new file with an editor, and follow instructions to fill config file wi
 
 Note that the folder called 'MASS_IMPORT_FOLDER' must be reachable by external users for saving files.
 
+You need to create 2 subfolders in that 'MASS_IMPORT_FOLDER', called 'saved' and 'treated'. 
+
+Both must be reachable in writing for webserver, treated must be reachable in reading for external users to get back their files with patients informations replaced.
+
 _<h2>7. Install database</h2>_
 Connect to Mysql :
 
